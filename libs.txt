@@ -1,0 +1,7 @@
+pypdf
+python-docx
+openpyxl
+xlrd
+pywin32
+py7zr
+rarfile
